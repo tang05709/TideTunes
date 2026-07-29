@@ -1,0 +1,18 @@
+<RCC>
+    <qresource prefix="/TideTunes">
+        <file>Resource/bg.png</file>
+        <file>Resource/logo.png</file>
+        <file>Resource/menu.png</file>
+        <file>Resource/next.png</file>
+        <file>Resource/play.png</file>
+        <file>Resource/prev.png</file>
+        <file>Resource/random.png</file>
+        <file>Resource/search.png</file>
+        <file>Resource/sequence.png</file>
+        <file>Resource/close.png</file>
+        <file>Resource/minimize.png</file>
+        <file>Resource/app.qss</file>
+        <file>Resource/gramophone.png</file>
+        <file>Resource/pause.png</file>
+    </qresource>
+</RCC>
